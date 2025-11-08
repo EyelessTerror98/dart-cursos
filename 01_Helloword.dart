@@ -1,5 +1,5 @@
 void main(){
-    var myname = "Arturo Morales";
+    var myname = "john lennon";
 
     print("Hola"+ myname);
 }
